@@ -1,17 +1,6 @@
 {
-  "name": "nbahurting-official-store",
-  "version": "2.0.0",
+  "name": "nbahurting-neon-arena",
+  "version": "1.1.0",
   "private": true,
-  "type": "module",
-  "scripts": {
-    "dev": "vercel dev",
-    "start": "vercel dev"
-  },
-  "dependencies": {
-    "@supabase/supabase-js": "^2.57.0",
-    "jose": "^6.1.0"
-  },
-  "devDependencies": {
-    "vercel": "^48.1.0"
-  }
+  "type": "module"
 }
